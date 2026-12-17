@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+title: US federal General Schedule pay, 2026, all 58 locality areas
+message: If you use this dataset, cite it as below.
+type: dataset
+authors:
+  - name: U.S. Office of Personnel Management
+    website: https://www.opm.gov/
+  - name: Federal Resume Builder
+    website: https://federalresumebuilder.com/
+version: "2026.1"
+date-released: 2026-12-11
+url: https://federalresumebuilder.com/data/
+repository-code: https://github.com/iswangheng/us-federal-gs-pay-2026
+license: CC0-1.0
+abstract: >-
+  Every 2026 US federal General Schedule pay rate: 58 locality areas plus the
+  national base table, GS-1 to GS-15, steps 1 to 10, 8,850 rows, transcribed
+  from the OPM 2026 pay workbook into CSV and JSON.
+keywords:
+  - general schedule
+  - federal pay
+  - locality pay
+  - opm
+  - government salaries
